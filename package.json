@@ -1,0 +1,11 @@
+{
+  "name": "05-tinyml-sensor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TinyML Sensor - Edge inference anomaly detection",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
